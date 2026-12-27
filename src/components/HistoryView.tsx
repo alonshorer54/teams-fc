@@ -383,7 +383,7 @@ function ResultPicker({
   /*
    * הסימון נשמר רק בלחיצה על "שמירת התוצאה". כששמרנו בכל לחיצה, בדיקת הדירוגים
    * רצה על תוצאה חלקית ("שחור ניצחה" לפני שסומנו האחרות) והחלון הראה שחקנים
-   * עולים שבסוף לא זזו (אלון, 2.11)
+   * עולים שבסוף לא זזו.
    */
   const [draft, setDraft] = useState<Placements | null>(value);
   const dirty = !!draft !== !!value || teams.some((t) => draft?.[t] !== value?.[t]);
